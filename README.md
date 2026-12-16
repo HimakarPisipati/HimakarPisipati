@@ -1,199 +1,203 @@
-# HIMAKAR | Developer Profile
 
 <!-- ========================================================= -->
-<!--              ANIMATED CONTRIBUTION PROFILE               -->
+<!--                    GITHUB PROFILE README                  -->
 <!-- ========================================================= -->
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Himakar Pisipati Cyberpunk Banner">
+</p>
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=HimakarPisipati&label=Profile%20Views&color=3B82F6&style=for-the-badge" alt="Profile Views" />
+</p>
+
+<h1 align="center">Hi 👋, I'm Himakar Pisipati</h1>
+
+<h3 align="center">
+Final Year Computer Science Student • Full Stack Developer • AI Enthusiast
+</h3>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/header-light.svg">
-    <img src="./profile/cards/header-dark.svg" width="100%" alt="Himakar Pisipati - AI/ML and Full Stack Developer">
-  </picture>
+Building software that solves real-world problems with modern technologies.
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HimakarPisipati&label=PROFILE%20VIEWS&color=E1141A&style=flat-square" alt="Profile Views">
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;AI+%26+Computer+Vision+Enthusiast;Building+Useful+Software;Always+Learning+New+Technologies;Open+to+Internships+%26+Collaborations" />
 </p>
 
-<!-- ========================================================= -->
-<!--                         ABOUT                             -->
-<!-- ========================================================= -->
+---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg">
-  <img src="./profile/cards/about-dark.svg" width="100%" alt="About Himakar - Developer Journey">
-</picture>
+# 💫 About Me
 
-<!-- ========================================================= -->
-<!--                       TECH STACK                          -->
-<!-- ========================================================= -->
+🎓 Final Year **B.Tech Computer Science & Engineering** student at **Amrita Vishwa Vidyapeetham**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/stack-light.svg">
-  <img src="./profile/cards/stack-dark.svg" width="100%" alt="Technologies and Tools">
-</picture>
+💻 Passionate about building **real-world applications** that solve everyday problems using modern web technologies and AI.
 
-<!-- ========================================================= -->
-<!--                     GITHUB STATISTICS                     -->
-<!-- ========================================================= -->
+🚀 My projects focus on **Full Stack Development**, **Artificial Intelligence**, **Computer Vision**, and **Cybersecurity**.
 
-## GitHub Activity
+🌱 Currently improving my knowledge in **System Design**, **Advanced Backend Development**, **Computer Vision**, and **GATE CSE**.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg">
-    <img src="./profile/cards/stats-dark.svg" width="49%" alt="GitHub Statistics">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg">
-    <img src="./profile/cards/languages-dark.svg" width="49%" alt="Programming Language Distribution">
-  </picture>
+🎯 Looking for opportunities as a
+
+- Software Development Engineer
+- Full Stack Developer
+- Backend Developer
+- AI Engineer
+
+---
+
+
+# 🛠 Tech Stack
+
+## Languages
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge"/>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg">
-    <img src="./profile/cards/streak-dark.svg" width="100%" alt="GitHub Contribution Calendar and Streak">
-  </picture>
+## Frontend
+
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite"/>
+<img src="https://img.shields.io/badge/TailwindCSS-38BDF8?style=for-the-badge&logo=tailwind-css"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3"/>
 </p>
 
-<!-- ========================================================= -->
-<!--                       ACHIEVEMENTS                        -->
-<!-- ========================================================= -->
+## Backend
 
-## Achievements
-
-- Top 50 Finalist — HackBLR Cybersecurity Hackathon.
-- Developed full-stack applications addressing real-world problems.
-- Built AI-powered applications using Computer Vision and Generative AI.
-- Continuously exploring software engineering, AI and cybersecurity.
-
-<!-- ========================================================= -->
-<!--                     FEATURED PROJECTS                     -->
-<!-- ========================================================= -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-heading-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/projects-heading-light.svg">
-  <img src="./profile/cards/projects-heading-dark.svg" width="100%" alt="Featured Projects">
-</picture>
-
-<p align="center">
-  <a href="REPLACE_WITH_CAMPUSSPEND_REPOSITORY_URL">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-campusspend-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-campusspend-light.svg">
-      <img src="./profile/cards/project-campusspend-dark.svg" width="49%" alt="CampusSpend - Smart Expense Tracker">
-    </picture>
-  </a>
-  <a href="REPLACE_WITH_MEDIVISION_REPOSITORY_URL">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-medivision-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-medivision-light.svg">
-      <img src="./profile/cards/project-medivision-dark.svg" width="49%" alt="MediVision AI - Chest X-Ray Analysis">
-    </picture>
-  </a>
-  <a href="REPLACE_WITH_DOCFLOW_REPOSITORY_URL">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-docflow-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-docflow-light.svg">
-      <img src="./profile/cards/project-docflow-dark.svg" width="49%" alt="DocFlow - Document Processing">
-    </picture>
-  </a>
-  <a href="REPLACE_WITH_AQUAVISION_REPOSITORY_URL">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-aquavision-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-aquavision-light.svg">
-      <img src="./profile/cards/project-aquavision-dark.svg" width="49%" alt="AquaVision AI - Object Detection and Segmentation">
-    </picture>
-  </a>
+<p>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js"/>
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask"/>
 </p>
 
-<!-- ========================================================= -->
-<!--                   CURRENTLY LEARNING                      -->
-<!-- ========================================================= -->
+## Databases
 
-## Currently Learning
-
-- Advanced System Design and Backend Architecture.
-- Artificial Intelligence and Machine Learning.
-- Computer Vision and Explainable AI.
-- Cloud Computing and AWS.
-- Docker and DevOps Fundamentals.
-- Data Structures and Algorithms for GATE CSE.
-
-<!-- ========================================================= -->
-<!--                    COLLABORATION                          -->
-<!-- ========================================================= -->
-
-## Open to Collaborate
-
-Interested in collaborating on:
-
-- Full-Stack Web Applications.
-- AI and Machine Learning Projects.
-- Computer Vision and Deep Learning.
-- Open-Source Contributions.
-- Cybersecurity and Network Security.
-- Research and Innovative Technology Projects.
-
-<!-- ========================================================= -->
-<!--                      CONNECT                              -->
-<!-- ========================================================= -->
-
-## Connect With Me
-
-<p align="center">
-  <a href="https://github.com/HimakarPisipati">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-github-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-github-light.svg">
-      <img src="./profile/cards/link-github-dark.svg" width="23%" alt="GitHub">
-    </picture>
-  </a>
-  <a href="mailto:pisipatihimakar@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-email-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-email-light.svg">
-      <img src="./profile/cards/link-email-dark.svg" width="23%" alt="Email">
-    </picture>
-  </a>
-  <a href="https://www.linkedin.com/in/pisipatihimakar">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-linkedin-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-linkedin-light.svg">
-      <img src="./profile/cards/link-linkedin-dark.svg" width="23%" alt="LinkedIn">
-    </picture>
-  </a>
-  <a href="https://himakarpisipati.github.io/PisipatiHimakar/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-portfolio-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-portfolio-light.svg">
-      <img src="./profile/cards/link-portfolio-dark.svg" width="23%" alt="Portfolio">
-    </picture>
-  </a>
+<p>
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite"/>
 </p>
 
-<!-- ========================================================= -->
-<!--                         FOOTER                             -->
-<!-- ========================================================= -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/footer-light.svg">
-  <img src="./profile/cards/footer-dark.svg" width="100%" alt="Everything up-to-date">
-</picture>
+
+## 🤖 AI & ML
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/Transformers-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/YOLO-111111?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ByteTrack-111111?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white"/>
+</p>
+
+## Tools
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode"/>
+</p>
+
+---
+
+# 📊 GitHub Statistics
+
 
 <p align="center">
-  <i>Building. Learning. Experimenting. Contributing.</i>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </p>
 
 <p align="center">
-  ⭐ If you find my projects interesting, consider giving them a star!
+
+<img src="https://streak-stats.demolab.com?user=HimakarPisipati&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 🏆 Achievements
+
+🏅 Top 50 Finalist — HackBLR Cybersecurity Hackathon
+
+💻 Developed multiple production-ready full stack applications
+
+🤖 Built AI-powered applications using Computer Vision and Generative AI
+
+📈 Continuously expanding expertise in modern software engineering
+
+---
+
+# 📚 Currently Learning
+
+- Advanced System Design
+- Computer Vision
+- AI Applications
+- Backend Architecture
+- Docker
+- DevOps Fundamentals
+
+---
+
+# 🤝 Open to Collaborate
+
+I'm always interested in collaborating on
+
+- 🚀 Full Stack Projects
+- 🤖 AI Applications
+- 🌍 Open Source
+- 💡 Startup Ideas
+- 🔐 Cybersecurity Projects
+- 📚 Research Projects
+
+---
+
+# 🌐 Connect With Me
+
+<p align="left">
+
+📧 Email:
+pisipatihimakar@gmail.com
+
+💼 LinkedIn:
+www.linkedin.com/in/pisipatihimakar
+
+🌐 Portfolio:
+https://himakarpisipati.github.io/PisipatiHimakar/
+
+
+
+</p>
+
+---
+
+# 💡 Fun Fact
+
+> I enjoy building software that solves everyday problems—from managing student finances to AI-powered crowd safety and productivity tools.
+
+---
+
+<p align="center">
+
+⭐️ Thanks for visiting my profile! If you like my work, consider starring my repositories.
+
 </p>
